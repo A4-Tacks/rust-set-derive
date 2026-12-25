@@ -1,0 +1,10 @@
+name: This ref ci
+
+on:
+  push:
+    branches: ["main"]
+  pull_request:
+
+jobs:
+  ci:
+    uses: A4-Tacks/mini-rs-lib-ci/.github/workflows/ci.yml@main
